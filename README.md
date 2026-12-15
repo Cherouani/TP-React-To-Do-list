@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+# To-Do App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Application web de gestion de tâches, simple et élégante : planifiez vos tâches jour par jour grâce à un calendrier hebdomadaire, créez votre compte avec une photo de profil et personnalisez l'interface avec plus d'une dizaine de thèmes.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Aperçu
 
-### `npm start`
+### Authentification
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Connexion (thème clair) | Connexion (thème sombre) |
+|---|---|
+| ![Connexion clair](screenshots/01-connexion-light.jpg) | ![Connexion sombre](screenshots/03-connexion-dark.jpg) |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Inscription (vide) | Inscription (formulaire rempli, thème Valentine) |
+|---|---|
+| ![Inscription](screenshots/02-inscription-light.jpg) | ![Inscription remplie](screenshots/04-inscription-valentine.jpg) |
 
-### `npm test`
+### Gestion des tâches
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Page d'accueil (aucune tâche) | Liste de tâches |
+|---|---|
+| ![Accueil vide](screenshots/05-accueil-vide.jpg) | ![Liste de tâches](screenshots/09-liste-taches.jpg) |
 
-### `npm run build`
+| Calendrier hebdomadaire | Navigation vers la semaine suivante |
+|---|---|
+| ![Calendrier](screenshots/06-theme-dark-calendrier.jpg) | ![Semaine suivante](screenshots/07-semaine-suivante.jpg) |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Compte utilisateur
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+![Menu compte](screenshots/08-menu-compte.jpg)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Thèmes
 
-### `npm run eject`
+![Choix des thèmes](screenshots/10-choix-themes.jpg)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+| Synthwave | Emerald |
+|---|---|
+| ![Synthwave](screenshots/11-theme-synthwave.jpg) | ![Emerald](screenshots/12-theme-emerald.jpg) |
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Fonctionnalités
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+-  **Inscription et connexion** : nom complet, email, mot de passe (avec bouton afficher/masquer) et photo de profil avec aperçu.
+- **Calendrier hebdomadaire** : navigation semaine par semaine (‹ ›), retour rapide à « Aujourd'hui », affichage ou masquage du calendrier.
+- **Indicateurs** : un point sous chaque jour qui contient des tâches.
+- **Ajout de tâches** pour le jour sélectionné, avec la date d'ajout affichée.
+- **Marquer une tâche comme terminée** (texte barré) et 🗑️ **la supprimer**.
+- **Compteur de tâches** dans la barre de navigation.
+- **Menu compte** : photo, nom, email, Paramètres et Déconnexion.
+- **Thèmes** : Light, Dark, Cupcake, Bumblebee, Emerald, Corporate, Synthwave, Retro, Cyberpunk, Valentine, Halloween, Garden, Forest, etc.
+- **Bascule rapide clair / sombre** depuis la barre de navigation.
+- Interface responsive avec un pied de page (liens utiles, ressources, réseaux sociaux).
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Utilisation
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Créez un compte via **Inscription** (avec une photo de profil si vous le souhaitez), puis connectez-vous.
+2. Sélectionnez un jour dans le calendrier.
+3. Saisissez une tâche dans le champ « Nouvelle tâche pour ce jour » et cliquez sur **Ajouter**.
+4. Cochez la case pour terminer une tâche, ou cliquez sur **Supprimer** pour la retirer.
+5. Ouvrez le menu (☰) pour changer de thème, ou cliquez sur l'icône pour passer en mode sombre.
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
