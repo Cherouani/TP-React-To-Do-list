@@ -10,33 +10,33 @@ Application web de gestion de tâches, simple et élégante : planifiez vos tâc
 
 | Connexion (thème clair) | Connexion (thème sombre) |
 |---|---|
-| ![Connexion clair](screenshots/01-connexion-light.jpg) | ![Connexion sombre](screenshots/03-connexion-dark.jpg) |
+| ![Connexion clair](Screenshots/01-connexion-light.jpg) | ![Connexion sombre](Screenshots/03-connexion-dark.jpg) |
 
 | Inscription (vide) | Inscription (formulaire rempli, thème Valentine) |
 |---|---|
-| ![Inscription](screenshots/02-inscription-light.jpg) | ![Inscription remplie](screenshots/04-inscription-valentine.jpg) |
+| ![Inscription](Screenshots/02-inscription-light.jpg) | ![Inscription remplie](Screenshots/04-inscription-valentine.jpg) |
 
 ### Gestion des tâches
 
 | Page d'accueil (aucune tâche) | Liste de tâches |
 |---|---|
-| ![Accueil vide](screenshots/05-accueil-vide.jpg) | ![Liste de tâches](screenshots/09-liste-taches.jpg) |
+| ![Accueil vide](Screenshots/05-accueil-vide.jpg) | ![Liste de tâches](Screenshots/09-liste-taches.jpg) |
 
 | Calendrier hebdomadaire | Navigation vers la semaine suivante |
 |---|---|
-| ![Calendrier](screenshots/06-theme-dark-calendrier.jpg) | ![Semaine suivante](screenshots/07-semaine-suivante.jpg) |
+| ![Calendrier](Screenshots/06-theme-dark-calendrier.jpg) | ![Semaine suivante](Screenshots/07-semaine-suivante.jpg) |
 
 ### Compte utilisateur
 
-![Menu compte](screenshots/08-menu-compte.jpg)
+![Menu compte](Screenshots/08-menu-compte.jpg)
 
 ### Thèmes
 
-![Choix des thèmes](screenshots/10-choix-themes.jpg)
+![Choix des thèmes](Screenshots/10-choix-themes.jpg)
 
 | Synthwave | Emerald |
 |---|---|
-| ![Synthwave](screenshots/11-theme-synthwave.jpg) | ![Emerald](screenshots/12-theme-emerald.jpg) |
+| ![Synthwave](Screenshots/11-theme-synthwave.jpg) | ![Emerald](Screenshots/12-theme-emerald.jpg) |
 
 ---
 
@@ -46,7 +46,7 @@ Application web de gestion de tâches, simple et élégante : planifiez vos tâc
 - **Calendrier hebdomadaire** : navigation semaine par semaine (‹ ›), retour rapide à « Aujourd'hui », affichage ou masquage du calendrier.
 - **Indicateurs** : un point sous chaque jour qui contient des tâches.
 - **Ajout de tâches** pour le jour sélectionné, avec la date d'ajout affichée.
-- **Marquer une tâche comme terminée** (texte barré) et 🗑️ **la supprimer**.
+- **Marquer une tâche comme terminée** (texte barré) et **la supprimer**.
 - **Compteur de tâches** dans la barre de navigation.
 - **Menu compte** : photo, nom, email, Paramètres et Déconnexion.
 - **Thèmes** : Light, Dark, Cupcake, Bumblebee, Emerald, Corporate, Synthwave, Retro, Cyberpunk, Valentine, Halloween, Garden, Forest, etc.
